@@ -121,7 +121,9 @@ quality is sufficient for speech.
 - The wake-word → call handover (listener yields the microphone to the
   call, resumes on close) — the v2 build's centerpiece.
 - Suppression characterization (Alfa/Bravo/Charlie) and the staged
-  counted-injection test if W returns.
+  counted-injection test if W returns. **Suppression resolved
+  2026-11-12**: see
+  [voice-call-suppression-2026-11-12.md](voice-call-suppression-2026-11-12.md).
 - Functional AEC cancellation test; the split-route decision.
 - The DSP level sag in sustained capture (beam/raw-mic discrimination
   run is designed, not yet executed).

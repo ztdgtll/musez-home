@@ -136,6 +136,11 @@ to every gate opening.
   verdicts alternate within single calls under one configuration. The wedge (total input
   silence) has not recurred since 2026-11-05 23:49; the counted
   protocol for its return stays armed.
+  **Resolved 2026-11-12** — the trigger was the SDK's hardcoded
+  `device: "mcu-wearable"` session hint; a four-call A/B took
+  suppressions to zero with the hint omitted, and the subclass
+  workaround is adopted in production. See
+  [voice-call-suppression-2026-11-12.md](voice-call-suppression-2026-11-12.md).
 - The chosen spoken close phrase ("Ok bye Muse") is still untested
   against the server.
 - Echo work was preventive throughout; the functional residual-echo
